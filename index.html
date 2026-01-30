@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Event Dashboard</h1>
+
+<div class="wrapper">
+    <div class="form-box">
+        <h2>Create Event</h2>
+
+        <input type="text" id="title" placeholder="Event title">
+        <input type="date" id="date">
+
+        <select id="category">
+            <option>sports</option>
+            <option>Birthday</option>
+            <option>home</option>
+        </select>
+
+        <textarea id="desc" placeholder="Description"></textarea>
+
+        <button onclick="addEvent()">Add Event</button>
+    </div>
+
+    <div class="list-box">
+        <div class="list-header">
+            <h2>My Events</h2>
+            <button onclick="clearEvents()" class="danger">Clear All</button>
+        </div>
+
+        <div id="events"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
